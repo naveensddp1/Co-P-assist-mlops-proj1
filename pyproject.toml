@@ -9,3 +9,8 @@ packages = {find = {}}
 
 [tool.setuptools.dynamic]
 dependencies = {file = "requirements.txt"}
+
+[tool.uv.workspace]
+members = [
+    "src",
+]
